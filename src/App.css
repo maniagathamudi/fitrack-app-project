@@ -36,3 +36,115 @@
     transform: rotate(360deg);
   }
 }
+.highlight {
+  background: #22c55e !important;
+  color: white !important;
+  border-radius: 50%;
+}
+
+.highlight-strong {
+  background: #166534 !important;
+  color: white !important;
+  border-radius: 50%;
+}
+/* Calendar container */
+.react-calendar {
+  border-radius: 15px;
+  padding: 15px;
+  border: none;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Selected date */
+.react-calendar__tile--active {
+  background: #6366f1 !important;
+  color: white !important;
+  border-radius: 10px;
+}
+
+/* Hover */
+.react-calendar__tile:hover {
+  background: #a5b4fc;
+  border-radius: 10px;
+}
+
+/* 🔥 Workout dot */
+.highlight {
+  position: relative;
+}
+
+.highlight::after {
+  content: "";
+  position: absolute;
+  bottom: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 6px;
+  background: #22c55e;
+  border-radius: 50%;
+}
+/* Exercise Page Styling */
+
+.exercise-container {
+  padding: 30px;
+}
+
+.exercise-header {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.exercise-controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.exercise-controls input,
+.exercise-controls select {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.exercise-card {
+  background: white;
+  color: black;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.exercise-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+
+.exercise-info h3 {
+  margin: 0;
+}
+
+.exercise-info p {
+  margin: 5px 0;
+  color: gray;
+}
+
+.add-btn {
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  opacity: 0.9;
+}
